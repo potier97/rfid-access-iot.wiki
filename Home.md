@@ -14,12 +14,16 @@ Este proyecto tiene como objetivo controlar el acceso a una puerta utilizando un
 - **AWS IoT Core**: Plataforma en la nube para gestionar los dispositivos IoT y asegurar la comunicación.
 
 
-## Desarrollo de funcionalidades:
+## Funcionalidades:
 
 Estas se encuentran definidas en la sección de historias de usuario.
 
-- [x] Ampliar el sistema con características adicionales, como la gestión de usuarios y la analítica de acceso.
+## Mejoras
 
+- [ ] Ampliar el sistema con características adicionales, como la gestión de usuarios y la analítica de acceso.
+- [ ] Automatización de creación de objetos para desplegar
+- [ ] Control global del estado de todos los dispositivos
+- [ ] Sitio Web Administrativo para gestión de usuarios
 
 Documentación
 
