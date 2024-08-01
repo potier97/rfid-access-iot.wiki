@@ -10,7 +10,6 @@
  - [HU08](./HU08)
  - [HU09](./HU09)
  - [HU10](./HU10)
- - [HU11](./HU11)
 
 ---
 ## Arquitectura
